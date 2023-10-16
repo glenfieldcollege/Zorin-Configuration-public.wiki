@@ -1,7 +1,5 @@
 Here are some example screenshots of the results of running the deploy script:
 
-A few Screenshots of the result of running deploy:
-
 **Login Screen:**
 ![](https://github.com/glenfieldcollege/Zorin-Configuration-public/blob/main/Zorin-Example/Login-Screen.png)
 
